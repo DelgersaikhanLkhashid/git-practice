@@ -14,4 +14,5 @@ I will use a Pull Request to merge my feature branch into main.
 
 ## 4. Merge Conflict Practice
 
+****I will collaborate with a classmate to create and resolve a real merge conflict.
 林深 is learning Git merge conflict resolution.
